@@ -1,0 +1,7 @@
+- [大肥鱼使用手册](https://github.com/RoamerFly/wechat-agent/wiki/Home)
+- [安装与启动](https://github.com/RoamerFly/wechat-agent/wiki/installation)
+- [首次配置与第一条回复](https://github.com/RoamerFly/wechat-agent/wiki/first-chat)
+- [群聊、偏好与记忆](https://github.com/RoamerFly/wechat-agent/wiki/conversations)
+- [实战：附件转 PDF 与私人声线](https://github.com/RoamerFly/wechat-agent/wiki/artifacts)
+- [插件选择、安装与开发](https://github.com/RoamerFly/wechat-agent/wiki/plugins)
+- [排障、更新与数据维护](https://github.com/RoamerFly/wechat-agent/wiki/operations)
